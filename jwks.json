@@ -2,15 +2,11 @@
   "keys": [
     {
       "kty": "RSA",
+      "use": "sig",
+      "alg": "RS384",
       "n": "my-_jxDUxh1SeZ1NUaU5Prt5HhiUvBybMPsiFjUWpERSQz1K4M4PpK3kPpGHT3jmlRS38iKE6l6sPjqUo8UEQVHj4xo7ZOR9wBMgfq33axl1dXABUAh3-wdy3s8OicGVUAgDKOtBpJrBTLQN33VqO8qw_kVnVc7RnU3_9kAmYqx1JIdIo6NBIX_ggH39sb4qdDzoOWzxarI7Rd9UB25Peqh7TI_5QZF2qtYwUj_LYYCkKIWzZBBkJwOWGlEE-B1Lx3wrH2BkCJAxA581s0lp-isWq-zdZLdvCeckiDosKSTWZLQ62tBoUzsJOGDKV0xT9tJ0uLaPhw05jPnISwaBiw",
       "e": "AQAB",
-      "kid": "dhxp-key-1",
-      "d": "kt2rs-SdecTUkCd5TEuRtveZKH7iC14juikORBKITNF4XkaxwUhfMFBFTrjA8mcyCqwQ-CUk3jfzyrf7ZeXkL0K0d4CGmOczqYWM9B3Miiu4ml2tGTvOF-9YRzADZ5S_HfB3Rftfa5NDB5uYaQ1SbnysPb8b4gs9HMz78OZv30ZrWsF6FLh0iwbGPA3LZnyZCsht9la1NyxCHEF_2yFOziG3lALkfMPMu-qNOIkiF4i4vpB6p2OVnnBovukorND9T9cV0mG7SZHf1lxY2viCxUEn4Q7wW2sZUPYHBJYF3YwC57wUX7yaHHVw-YqU9WA5Spu81cl89NCHmdhM9QUl",
-      "p": "1hi9rDnc0BoZA9p9lOeFmw91WEF8da90ITlnWMlRj5thgkPZIffDNom5fcGCxe7iMSkaHE4ZJM5ZF-fHQMVgXE7zbyi4t5UeOjJdE2qZqt-8rXxWnvSJ_CTalvQJgC4giuck_6N3ZPtWr4dy3FelVqyxyCdjLn8_4tfbNKxN_tc",
-      "q": "uY9UgJW16HGsB6LWSgUJbJyOH3iQ2phw2R5Mmhb_SLdsdbr8bxfrLkj6OyNIteOPrVjQnX0RlnOz6hKeS6aVX1bIxQIyCW65WeMmHT313GAfteLBHNUes85iqHyW40VCiC4rRxOduE5-gWKjnJQ2nfTktV_BR7UfiVbb4KuXAG0",
-      "dp": "zv6eq5xKDH2e_-XIEyaBO3kHqCuwbIwVSGYasHH8RE8jSHHWxgupFtqzl413pW0gDg3CK-mqT7ad1woF0G7Eipreq_OAHCa1UekNqk8fgWDOKCGWEhs2Ka1sFhSd9usiFYoDcJIYRm7m0dCwUa7_sTxIqs7CCtuG5ghy7ItG4YM",
-      "dq": "G0CCn5PdMHMpWcG_iQVuWeYwNU0GsSP8RtbdVzATdAGES1IX6tTvdE_BeFf5QMVX_5RwpwCMSbVacgEkAGZJv8PGHrDw2lPJovrqSRcleaUgYx0XUX23UZ74_Fe37U7ps4hcUMb_vebBS41KDB_0WYRy5nRWtYpTRF9eUYPB3I0",
-      "qi": "U-p7o8uuSmmt-oMzDARxU63p8i16XrJHuYS9ceAAb4RlcddFgVkkSg5iwIvaAeCBMvvYXWaXu_GkzdTSggqqcVxABYz2bK28L6jWrRBcpXwn6HEG_2CD4CecYcTHkuyv1uBVHi-ieOh0nJhdOoTrPuY6o3wNrD0IQRDntOuU3p4"
+      "kid": "dhxp-key-1"
     }
   ]
 }
